@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10141f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+#stage { text-align: center; }
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .55);
+  background: #0c2f1a;
+  cursor: pointer;
+}
+#hint {
+  margin: 10px 0 0;
+  color: #9aa7bd;
+  font-size: 14px;
+  letter-spacing: .02em;
+}
